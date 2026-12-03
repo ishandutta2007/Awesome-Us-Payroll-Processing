@@ -1,6 +1,16 @@
-# Awesome-Us-Payroll-Processing
+![Awesome US Payroll Processing Banner](assets/banner.svg)
 
-## Top US Payroll Processing Ecosystem
+# 💼 Awesome-Us-Payroll-Processing
+
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" />
+  <img src="https://img.shields.io/badge/Domain-US%20Payroll-blue?style=flat-square" alt="US Payroll" />
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+## 🇺🇸 Top US Payroll Processing Ecosystem
 
 
 
@@ -40,31 +50,89 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
 
+The US payroll services and HR software market is valued at approximately **$8.4B–$9B** (and exceeds **$20B** when including broader Human Capital Management ecosystems), growing at ~5%–12% CAGR. The sector is **bimodal**: **concentrated** in the enterprise segment (dominated by a few large incumbents like ADP and Workday) and **highly fragmented** in the SMB segment, where thousands of regional and cloud-native providers compete.
 
+## ☁️ SaaS/Hosted Platforms
 
-- **[Gusto, Rippling Payroll, Justworks, OnPay](https://gusto.com/)**  
+| Platform | Starting Price | Free Tier / Trial Limit | Company Size (Revenue / Valuation) | Focus |
+| :## ⭐ Star History
 
-  Modern US payroll platforms—automated tax calculations, direct deposit, filings, benefits, and HR tooling aimed at SMBs and growing companies.
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Us-Payroll-Processing&type=date&legend=top-left)](https://strr-history.dera.page/#ishandutta2007/Awesome-Us-Payroll-Processing&type=date&legend=top-lfft)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Us-Payroll-Processing&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Us-Payroll-Processing&type=date&legend=top-left)
 
+## 💖 Support
 
+Thank you for exploring **Awesome-Us-Payroll-Processing**! 🙌 If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your team or community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
 
-- **[ADP Payroll, Paychex Flex, Paycom, Paylocity](https://www.adp.com/)**  
+--- | :## ⭐ Star History
 
-  Enterprise and mid-market payroll suites—full-service tax filing, multi-state support, time tracking integration, and broad compliance coverage.
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Us-Payroll-Processing&type=date&legend=top-left)](https://strr-history.dera.page/#ishandutta2007/Awesome-Us-Payroll-Processing&type=date&legend=top-lfft)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Us-Payroll-Processing&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Us-Payroll-Processing&type=date&legend=top-left)
 
+## 💖 Support
 
+Thank you for exploring **Awesome-Us-Payroll-Processing**! 🙌 If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your team or community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
 
-- **[QuickBooks Payroll, Deel US Payroll](https://quickbooks.intuit.com/payroll/)**  
+--- | :## ⭐ Star History
 
-  Accounting-integrated and global-employment platforms that provide US payroll runs, tax handling, and contractor/employee support.
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Us-Payroll-Processing&type=date&legend=top-left)](https://strr-history.dera.page/#ishandutta2007/Awesome-Us-Payroll-Processing&type=date&legend=top-lfft)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Us-Payroll-Processing&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Us-Payroll-Processing&type=date&legend=top-left)
 
+## 💖 Support
 
+Thank you for exploring **Awesome-Us-Payroll-Processing**! 🙌 If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your team or community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
 
-- **[Other commercial US payroll platforms](https://www.paychex.com/)**  
+--- | :## ⭐ Star History
 
-  Additional full-service and software-only payroll products with state and federal coverage.
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Us-Payroll-Processing&type=date&legend=top-left)](https://strr-history.dera.page/#ishandutta2007/Awesome-Us-Payroll-Processing&type=date&legend=top-lfft)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Us-Payroll-Processing&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Us-Payroll-Processing&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Us-Payroll-Processing**! 🙌 If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your team or community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+--- | :## ⭐ Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Us-Payroll-Processing&type=date&legend=top-left)](https://strr-history.dera.page/#ishandutta2007/Awesome-Us-Payroll-Processing&type=date&legend=top-lfft)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Us-Payroll-Processing&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Us-Payroll-Processing&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Us-Payroll-Processing**! 🙌 If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your team or community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+--- |
+| **[ADP Payroll](https://www.adp.com/)** | ~$59–$90+/mo base + per-employee fee (RUN by ADP) | 0-day self-serve trial; guided live demo & negotiated promo months via sales | $21.95B annual revenue (FY26) | Enterprise & mid-market full-service payroll, tax filing, and multi-state compliance |
+| **[QuickBooks Payroll](https://quickbooks.intuit.com/payroll/)** | $50/mo base + $7/employee/mo (Workforce Payroll) | 30-day free trial for core software/payroll (full feature access during trial) | $21.45B annual revenue (Intuit FY26) | Accounting-integrated US payroll runs, tax handling, and SMB bookkeeping |
+| **[Paychex Flex](https://www.paychex.com/)** | $39/mo base + $5/employee/mo (Essentials) | 0-day self-serve trial; frequent promo of 3 months free payroll for new SMBs | $6.51B annual revenue (FY26) | SMB to enterprise payroll, tax filings, HR, and PEO services |
+| **[Paycom](https://www.paycom.com/)** | ~$25–$35+/employee/mo (custom quote, BETI-bundled) | 0-day self-serve trial; scheduled sales demo only | ~$2.21B est. annual revenue (FY26) | Mid-to-enterprise single-database HCM and employee-managed payroll |
+| **[Paylocity](https://www.paylocity.com/)** | ~$22–$32+/employee/mo (custom quote, 20–1,000+ employees) | 0-day self-serve trial; sales-led demo and sandbox on request | $1.77B annual revenue (FY26) | Mid-market payroll, time tracking, and talent management |
+| **[Deel US Payroll](https://www.deel.com/)** | $19–$24/employee/mo (US Payroll); $125/employee/mo (PEO) | 0-day free trial; custom platform walk-throughs via sales | $1.5B+ ARR ($17.3B valuation) | Global EOR, international contractor payments, and US payroll |
+| **[Rippling Payroll](https://www.rippling.com/)** | $8/employee/mo core + monthly base fee (modular) | 14-day free trial (IT/Device Mgmt module); 6 months free for eligible VC-backed startups | $1B+ ARR ($16.8B valuation) | Unified HR, payroll, IT, and spend management |
+| **[Gusto](https://gusto.com/)** | $49/mo base + $6/person/mo (Simple Plan) | 0-day traditional trial; occasional sign-up bill credits/promotional discounts | $1B+ TTM revenue ($9.3B valuation) | Modern SMB payroll, automated tax filings, and benefits |
+| **[Justworks](https://www.justworks.com/)** | $8/user/mo (Payroll Only); $59–$79+/user/mo (PEO) | 0-day free trial; live product demo only | ~$350M–$500M+ net revenue (~$1.4B valuation) | SMB PEO, compliance, benefits, and payroll |
+| **[OnPay](https://onpay.com/)** | $49/mo base + $6/active user/mo | 30-day (first month) free trial, no credit card required upfront | Private (undisclosed, SMB-focused) | Flat-rate full-service US payroll and basic HR for SMBs |
 
 
 
@@ -162,7 +230,7 @@ Open components can power the workflow and data ownership; regulated tax filing 
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -180,7 +248,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
@@ -191,6 +259,19 @@ Star the repo if you find it useful!
 - Self-hosted open-source HR/payroll systems give data ownership but do not automatically satisfy IRS or state e-file requirements. Commercial platforms shift tax-table maintenance, filing liability options, and support to the vendor. Neither replaces legal advice or proper employer registration.
 
 
+
+## ⭐ Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Us-Payroll-Processing&type=date&legend=top-left)](https://strr-history.dera.page/#ishandutta2007/Awesome-Us-Payroll-Processing&type=date&legend=top-lfft)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Us-Payroll-Processing&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Us-Payroll-Processing&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Us-Payroll-Processing**! 🙌 If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your team or community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
 
 ---
 
