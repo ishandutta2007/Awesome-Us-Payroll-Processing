@@ -280,3 +280,12 @@ Thank you for exploring **Awesome-Us-Payroll-Processing**! 🙌 If you found thi
 **Made for finance teams, HR operators, and builders exploring open approaches to US payroll.**  
 
 Let's expand practical open payroll and HR foundations while recognizing that continuous tax compliance and multi-state filing remain the strongest advantages of established commercial US payroll platforms.
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Us-Payroll-Processing&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Us-Payroll-Processing_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Us-Payroll-Processing_growth.svg">
+  </picture>
+</a>
